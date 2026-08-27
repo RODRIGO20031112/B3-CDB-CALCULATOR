@@ -29,6 +29,8 @@ Abra o seu terminal de preferência (PowerShell, CMD ou Bash) e siga os passos a
 
 ```bash
 git clone https://github.com/RODRIGO20031112/B3-CDB-CALCULATOR.git
+
+cd B3-CDB-CALCULATOR
 ```
 
 ### 2. Executar o Backend (.NET API)
