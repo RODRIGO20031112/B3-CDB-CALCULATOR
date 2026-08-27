@@ -1,0 +1,121 @@
+:host {
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background-color: #f4f7f6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  color: #333;
+}
+.container {
+  width: 100%;
+  max-width: 450px;
+  padding: 20px;
+}
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+header h1 {
+  margin: 0 0 5px 0;
+  font-size: 24px;
+  color: #0047bb;
+}
+header p {
+  margin: 0 0 25px 0;
+  color: #666;
+  font-size: 14px;
+}
+.form-group {
+  margin-bottom: 20px;
+}
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  font-size: 14px;
+}
+input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  box-sizing: border-box;
+  transition: border-color 0.2s;
+}
+input:focus {
+  border-color: #0047bb;
+  outline: none;
+}
+input.ng-invalid.ng-touched {
+  border-color: #d93025;
+}
+.error-messages small {
+  color: #d93025;
+  display: block;
+  margin-top: 5px;
+  font-size: 12px;
+}
+button {
+  width: 100%;
+  padding: 12px;
+  background-color: #0047bb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+button:hover:not(:disabled) {
+  background-color: #00368c;
+}
+button:disabled {
+  background-color: #a0bceb;
+  cursor: not-allowed;
+}
+.alert.error {
+  margin-top: 20px;
+  padding: 10px;
+  background-color: #fce8e6;
+  color: #b31412;
+  border-radius: 6px;
+  font-size: 14px;
+  text-align: center;
+}
+.result-card {
+  margin-top: 25px;
+  padding: 20px;
+  background-color: #f8f9fa;
+  border: 1px solid #e9ecef;
+  border-radius: 8px;
+}
+.result-card h2 {
+  margin: 0 0 15px 0;
+  font-size: 18px;
+  text-align: center;
+}
+.result-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+.result-row .gross {
+  color: #555;
+}
+.result-row .net {
+  color: #0d8226;
+  font-size: 18px;
+}
+.disclaimer {
+  margin-top: 15px;
+  font-size: 11px;
+  color: #777;
+  text-align: center;
+}

@@ -1,0 +1,11 @@
+d:\PESSOAL\APPLICATIONS\.NET\B3\B3.CdbCalculator.Domain\bin\Debug\net10.0\B3.CdbCalculator.Domain.deps.json
+D:\PESSOAL\APPLICATIONS\.NET\B3\B3.CdbCalculator.Domain\bin\Debug\net10.0\B3.CdbCalculator.Domain.dll
+D:\PESSOAL\APPLICATIONS\.NET\B3\B3.CdbCalculator.Domain\bin\Debug\net10.0\B3.CdbCalculator.Domain.pdb
+D:\PESSOAL\APPLICATIONS\.NET\B3\B3.CdbCalculator.Domain\obj\Debug\net10.0\B3.CdbCalculator.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\PESSOAL\APPLICATIONS\.NET\B3\B3.CdbCalculator.Domain\obj\Debug\net10.0\B3.CdbCalculator.Domain.AssemblyInfoInputs.cache
+D:\PESSOAL\APPLICATIONS\.NET\B3\B3.CdbCalculator.Domain\obj\Debug\net10.0\B3.CdbCalculator.Domain.AssemblyInfo.cs
+D:\PESSOAL\APPLICATIONS\.NET\B3\B3.CdbCalculator.Domain\obj\Debug\net10.0\B3.CdbCalculator.Domain.csproj.CoreCompileInputs.cache
+D:\PESSOAL\APPLICATIONS\.NET\B3\B3.CdbCalculator.Domain\obj\Debug\net10.0\B3.CdbCalculator.Domain.dll
+D:\PESSOAL\APPLICATIONS\.NET\B3\B3.CdbCalculator.Domain\obj\Debug\net10.0\refint\B3.CdbCalculator.Domain.dll
+D:\PESSOAL\APPLICATIONS\.NET\B3\B3.CdbCalculator.Domain\obj\Debug\net10.0\B3.CdbCalculator.Domain.pdb
+d:\PESSOAL\APPLICATIONS\.NET\B3\B3.CdbCalculator.Domain\obj\Debug\net10.0\ref\B3.CdbCalculator.Domain.dll

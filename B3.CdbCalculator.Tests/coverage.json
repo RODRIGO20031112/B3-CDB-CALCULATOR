@@ -1,0 +1,192 @@
+{
+  "B3.CdbCalculator.Application.dll": {
+    "D:\\PESSOAL\\APPLICATIONS\\.NET\\B3\\B3.CdbCalculator.Application\\Services\\CdbCalculationService.cs": {
+      "B3.CdbCalculator.Application.Services.CdbCalculationService": {
+        "B3.CdbCalculator.Domain.Models.InvestmentResult B3.CdbCalculator.Application.Services.CdbCalculationService::Calculate(System.Decimal,System.Int32,System.Threading.CancellationToken)": {
+          "Lines": {
+            "11": 9,
+            "12": 9,
+            "13": 2,
+            "14": 2,
+            "17": 7,
+            "18": 3,
+            "19": 3,
+            "22": 4,
+            "24": 4,
+            "25": 4
+          },
+          "Branches": [
+            {
+              "Line": 12,
+              "Offset": 14,
+              "EndOffset": 16,
+              "Path": 0,
+              "Ordinal": 0,
+              "Hits": 2
+            },
+            {
+              "Line": 12,
+              "Offset": 14,
+              "EndOffset": 33,
+              "Path": 1,
+              "Ordinal": 1,
+              "Hits": 7
+            },
+            {
+              "Line": 17,
+              "Offset": 42,
+              "EndOffset": 44,
+              "Path": 0,
+              "Ordinal": 2,
+              "Hits": 3
+            },
+            {
+              "Line": 17,
+              "Offset": 42,
+              "EndOffset": 61,
+              "Path": 1,
+              "Ordinal": 3,
+              "Hits": 4
+            }
+          ]
+        }
+      }
+    }
+  },
+  "B3.CdbCalculator.Domain.dll": {
+    "D:\\PESSOAL\\APPLICATIONS\\.NET\\B3\\B3.CdbCalculator.Domain\\Models\\InvestmentResult.cs": {
+      "B3.CdbCalculator.Domain.Models.InvestmentResult": {
+        "System.Decimal B3.CdbCalculator.Domain.Models.InvestmentResult::get_GrossValue()": {
+          "Lines": {
+            "6": 12
+          },
+          "Branches": []
+        },
+        "System.Decimal B3.CdbCalculator.Domain.Models.InvestmentResult::get_NetValue()": {
+          "Lines": {
+            "7": 12
+          },
+          "Branches": []
+        },
+        "System.Void B3.CdbCalculator.Domain.Models.InvestmentResult::.ctor(System.Decimal,System.Decimal)": {
+          "Lines": {
+            "4": 4
+          },
+          "Branches": []
+        }
+      }
+    },
+    "D:\\PESSOAL\\APPLICATIONS\\.NET\\B3\\B3.CdbCalculator.Domain\\Entities\\Rules\\CdbCalculatorRule.cs": {
+      "B3.CdbCalculator.Domain.Entities.Rules.CdbCalculatorRule": {
+        "B3.CdbCalculator.Domain.Models.InvestmentResult B3.CdbCalculator.Domain.Entities.Rules.CdbCalculatorRule::Calculate(System.Decimal,System.Int32)": {
+          "Lines": {
+            "12": 4,
+            "13": 4,
+            "15": 164,
+            "16": 78,
+            "17": 78,
+            "18": 78,
+            "20": 4,
+            "22": 4,
+            "23": 4,
+            "25": 4,
+            "27": 4,
+            "28": 4,
+            "29": 4,
+            "30": 4,
+            "31": 4
+          },
+          "Branches": [
+            {
+              "Line": 15,
+              "Offset": 46,
+              "EndOffset": 8,
+              "Path": 1,
+              "Ordinal": 1,
+              "Hits": 78
+            },
+            {
+              "Line": 15,
+              "Offset": 46,
+              "EndOffset": 48,
+              "Path": 0,
+              "Ordinal": 0,
+              "Hits": 4
+            }
+          ]
+        },
+        "System.Void B3.CdbCalculator.Domain.Entities.Rules.CdbCalculatorRule::.cctor()": {
+          "Lines": {
+            "8": 0,
+            "9": 0
+          },
+          "Branches": []
+        }
+      }
+    },
+    "D:\\PESSOAL\\APPLICATIONS\\.NET\\B3\\B3.CdbCalculator.Domain\\Entities\\Rules\\TaxRule.cs": {
+      "B3.CdbCalculator.Domain.Entities.Rules.TaxRule": {
+        "System.Decimal B3.CdbCalculator.Domain.Entities.Rules.TaxRule::GetTaxRateByMonths(System.Int32)": {
+          "Lines": {
+            "7": 4,
+            "8": 5,
+            "9": 4,
+            "10": 3,
+            "11": 1,
+            "12": 4
+          },
+          "Branches": [
+            {
+              "Line": 8,
+              "Offset": 10,
+              "EndOffset": 12,
+              "Path": 0,
+              "Ordinal": 0,
+              "Hits": 1
+            },
+            {
+              "Line": 8,
+              "Offset": 10,
+              "EndOffset": 29,
+              "Path": 1,
+              "Ordinal": 1,
+              "Hits": 3
+            },
+            {
+              "Line": 9,
+              "Offset": 39,
+              "EndOffset": 41,
+              "Path": 0,
+              "Ordinal": 2,
+              "Hits": 1
+            },
+            {
+              "Line": 9,
+              "Offset": 39,
+              "EndOffset": 55,
+              "Path": 1,
+              "Ordinal": 3,
+              "Hits": 2
+            },
+            {
+              "Line": 10,
+              "Offset": 65,
+              "EndOffset": 67,
+              "Path": 0,
+              "Ordinal": 4,
+              "Hits": 1
+            },
+            {
+              "Line": 10,
+              "Offset": 65,
+              "EndOffset": 84,
+              "Path": 1,
+              "Ordinal": 5,
+              "Hits": 1
+            }
+          ]
+        }
+      }
+    }
+  }
+}

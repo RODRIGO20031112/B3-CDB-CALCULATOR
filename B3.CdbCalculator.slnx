@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="B3.CdbCalculator.Api/B3.CdbCalculator.Api.csproj" />
+  <Project Path="B3.CdbCalculator.Application/B3.CdbCalculator.Application.csproj" />
+  <Project Path="B3.CdbCalculator.Domain/B3.CdbCalculator.Domain.csproj" />
+  <Project Path="B3.CdbCalculator.Tests/B3.CdbCalculator.Tests.csproj" />
+</Solution>

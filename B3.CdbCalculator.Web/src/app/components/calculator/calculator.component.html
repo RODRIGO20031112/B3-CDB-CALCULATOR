@@ -1,0 +1,73 @@
+<main class="container">
+  <div class="card">
+    <header>
+      <h1>Calculadora de CDB</h1>
+      <p>Simule seus rendimentos baseados no CDI e TB.</p>
+    </header>
+
+    <form [formGroup]="cdbForm" (ngSubmit)="onSubmit()">
+      <div class="form-group">
+        <label for="initialValue">Valor do Investimento (R$)</label>
+        <input
+          type="number"
+          id="initialValue"
+          formControlName="initialValue"
+          placeholder="Ex: 1000.00"
+          step="0.01"
+        />
+        <div
+          class="error-messages"
+          *ngIf="cdbForm.get('initialValue')?.invalid && cdbForm.get('initialValue')?.touched"
+        >
+          <small *ngIf="cdbForm.get('initialValue')?.errors?.['required']"
+            >O valor é obrigatório.</small
+          >
+          <small *ngIf="cdbForm.get('initialValue')?.errors?.['min']"
+            >O valor deve ser positivo (maior que zero).</small
+          >
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="months">Prazo de Resgate (Meses)</label>
+        <input type="number" id="months" formControlName="months" placeholder="Ex: 12" />
+        <div
+          class="error-messages"
+          *ngIf="cdbForm.get('months')?.invalid && cdbForm.get('months')?.touched"
+        >
+          <small *ngIf="cdbForm.get('months')?.errors?.['required']">O prazo é obrigatório.</small>
+          <small *ngIf="cdbForm.get('months')?.errors?.['min']"
+            >O prazo deve ser maior que 1 mês.</small
+          >
+        </div>
+      </div>
+
+      <button type="submit" [disabled]="cdbForm.invalid">Calcular Rendimento</button>
+    </form>
+
+    <div class="alert error" *ngIf="errorMessage">{{ errorMessage }}</div>
+
+    <!-- O bloco que exibe a resposta do backend na tela -->
+    <div class="result-card" *ngIf="result">
+      <h2>Resultado da Simulação</h2>
+
+      <div class="result-row">
+        <span>Valor Bruto:</span>
+        <strong class="gross">{{
+          result.grossValue | currency: 'BRL' : 'symbol' : '1.2-2' : 'pt-BR'
+        }}</strong>
+      </div>
+
+      <div class="result-row">
+        <span>Valor Líquido:</span>
+        <strong class="net">{{
+          result.netValue | currency: 'BRL' : 'symbol' : '1.2-2' : 'pt-BR'
+        }}</strong>
+      </div>
+
+      <p class="disclaimer">
+        * O valor líquido já contempla o desconto do Imposto de Renda conforme a tabela regressiva.
+      </p>
+    </div>
+  </div>
+</main>
