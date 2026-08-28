@@ -38,3 +38,4 @@ D:\PESSOAL\APPLICATIONS\.NET\B3\B3.CdbCalculator.Api\bin\Debug\net10.0\B3.CdbCal
 D:\PESSOAL\APPLICATIONS\.NET\B3\B3.CdbCalculator.Api\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
 D:\PESSOAL\APPLICATIONS\.NET\B3\B3.CdbCalculator.Api\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
 D:\PESSOAL\APPLICATIONS\.NET\B3\B3.CdbCalculator.Api\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\PESSOAL\APPLICATIONS\.NET\B3\B3.CdbCalculator.Api\obj\Debug\net10.0\B3.CdbCalculator.Api.sourcelink.json

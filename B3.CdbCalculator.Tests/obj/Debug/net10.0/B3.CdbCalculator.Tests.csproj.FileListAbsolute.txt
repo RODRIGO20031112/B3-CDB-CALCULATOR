@@ -100,3 +100,4 @@ d:\PESSOAL\APPLICATIONS\.NET\B3\B3.CdbCalculator.Tests\obj\Debug\net10.0\B3.CdbC
 d:\PESSOAL\APPLICATIONS\.NET\B3\B3.CdbCalculator.Tests\obj\Debug\net10.0\ref\B3.CdbCalculator.Tests.dll
 D:\PESSOAL\APPLICATIONS\.NET\B3\B3.CdbCalculator.Tests\bin\Debug\net10.0\B3.CdbCalculator.Application.dll
 D:\PESSOAL\APPLICATIONS\.NET\B3\B3.CdbCalculator.Tests\bin\Debug\net10.0\B3.CdbCalculator.Application.pdb
+D:\PESSOAL\APPLICATIONS\.NET\B3\B3.CdbCalculator.Tests\obj\Debug\net10.0\B3.CdbCalculator.Tests.sourcelink.json

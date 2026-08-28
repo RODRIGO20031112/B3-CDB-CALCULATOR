@@ -13,3 +13,4 @@ D:\PESSOAL\APPLICATIONS\.NET\B3\B3.CdbCalculator.Application\obj\Debug\net10.0\B
 D:\PESSOAL\APPLICATIONS\.NET\B3\B3.CdbCalculator.Application\obj\Debug\net10.0\refint\B3.CdbCalculator.Application.dll
 D:\PESSOAL\APPLICATIONS\.NET\B3\B3.CdbCalculator.Application\obj\Debug\net10.0\B3.CdbCalculator.Application.pdb
 d:\PESSOAL\APPLICATIONS\.NET\B3\B3.CdbCalculator.Application\obj\Debug\net10.0\ref\B3.CdbCalculator.Application.dll
+D:\PESSOAL\APPLICATIONS\.NET\B3\B3.CdbCalculator.Application\obj\Debug\net10.0\B3.CdbCalculator.Application.sourcelink.json

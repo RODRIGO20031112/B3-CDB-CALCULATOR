@@ -9,3 +9,4 @@ D:\PESSOAL\APPLICATIONS\.NET\B3\B3.CdbCalculator.Domain\obj\Debug\net10.0\B3.Cdb
 D:\PESSOAL\APPLICATIONS\.NET\B3\B3.CdbCalculator.Domain\obj\Debug\net10.0\refint\B3.CdbCalculator.Domain.dll
 D:\PESSOAL\APPLICATIONS\.NET\B3\B3.CdbCalculator.Domain\obj\Debug\net10.0\B3.CdbCalculator.Domain.pdb
 d:\PESSOAL\APPLICATIONS\.NET\B3\B3.CdbCalculator.Domain\obj\Debug\net10.0\ref\B3.CdbCalculator.Domain.dll
+D:\PESSOAL\APPLICATIONS\.NET\B3\B3.CdbCalculator.Domain\obj\Debug\net10.0\B3.CdbCalculator.Domain.sourcelink.json

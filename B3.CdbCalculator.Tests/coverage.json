@@ -58,19 +58,19 @@
       "B3.CdbCalculator.Domain.Models.InvestmentResult": {
         "System.Decimal B3.CdbCalculator.Domain.Models.InvestmentResult::get_GrossValue()": {
           "Lines": {
-            "6": 12
+            "6": 23
           },
           "Branches": []
         },
         "System.Decimal B3.CdbCalculator.Domain.Models.InvestmentResult::get_NetValue()": {
           "Lines": {
-            "7": 12
+            "7": 28
           },
           "Branches": []
         },
         "System.Void B3.CdbCalculator.Domain.Models.InvestmentResult::.ctor(System.Decimal,System.Decimal)": {
           "Lines": {
-            "4": 4
+            "4": 13
           },
           "Branches": []
         }
@@ -80,21 +80,21 @@
       "B3.CdbCalculator.Domain.Entities.Rules.CdbCalculatorRule": {
         "B3.CdbCalculator.Domain.Models.InvestmentResult B3.CdbCalculator.Domain.Entities.Rules.CdbCalculatorRule::Calculate(System.Decimal,System.Int32)": {
           "Lines": {
-            "12": 4,
-            "13": 4,
-            "15": 164,
-            "16": 78,
-            "17": 78,
-            "18": 78,
-            "20": 4,
-            "22": 4,
-            "23": 4,
-            "25": 4,
-            "27": 4,
-            "28": 4,
-            "29": 4,
-            "30": 4,
-            "31": 4
+            "12": 13,
+            "13": 13,
+            "15": 464,
+            "16": 219,
+            "17": 219,
+            "18": 219,
+            "20": 13,
+            "22": 13,
+            "23": 13,
+            "25": 13,
+            "27": 13,
+            "28": 13,
+            "29": 13,
+            "30": 13,
+            "31": 13
           },
           "Branches": [
             {
@@ -103,7 +103,7 @@
               "EndOffset": 8,
               "Path": 1,
               "Ordinal": 1,
-              "Hits": 78
+              "Hits": 219
             },
             {
               "Line": 15,
@@ -111,7 +111,7 @@
               "EndOffset": 48,
               "Path": 0,
               "Ordinal": 0,
-              "Hits": 4
+              "Hits": 13
             }
           ]
         },
@@ -128,12 +128,12 @@
       "B3.CdbCalculator.Domain.Entities.Rules.TaxRule": {
         "System.Decimal B3.CdbCalculator.Domain.Entities.Rules.TaxRule::GetTaxRateByMonths(System.Int32)": {
           "Lines": {
-            "7": 4,
-            "8": 5,
-            "9": 4,
-            "10": 3,
-            "11": 1,
-            "12": 4
+            "7": 13,
+            "8": 16,
+            "9": 14,
+            "10": 9,
+            "11": 3,
+            "12": 13
           },
           "Branches": [
             {
@@ -142,7 +142,7 @@
               "EndOffset": 12,
               "Path": 0,
               "Ordinal": 0,
-              "Hits": 1
+              "Hits": 3
             },
             {
               "Line": 8,
@@ -150,7 +150,7 @@
               "EndOffset": 29,
               "Path": 1,
               "Ordinal": 1,
-              "Hits": 3
+              "Hits": 10
             },
             {
               "Line": 9,
@@ -158,7 +158,7 @@
               "EndOffset": 41,
               "Path": 0,
               "Ordinal": 2,
-              "Hits": 1
+              "Hits": 4
             },
             {
               "Line": 9,
@@ -166,7 +166,7 @@
               "EndOffset": 55,
               "Path": 1,
               "Ordinal": 3,
-              "Hits": 2
+              "Hits": 6
             },
             {
               "Line": 10,
@@ -174,7 +174,7 @@
               "EndOffset": 67,
               "Path": 0,
               "Ordinal": 4,
-              "Hits": 1
+              "Hits": 3
             },
             {
               "Line": 10,
@@ -182,7 +182,7 @@
               "EndOffset": 84,
               "Path": 1,
               "Ordinal": 5,
-              "Hits": 1
+              "Hits": 3
             }
           ]
         }
